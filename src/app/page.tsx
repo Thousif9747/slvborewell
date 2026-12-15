@@ -1,1 +1,1 @@
-import {Home} from '@/components/Site'; export const metadata={alternates:{canonical:'/'}};export default function Page(){return <Home/>}
+import {Home} from '@/components/Site';import {pageMetadata} from '@/lib/seo';export const metadata=pageMetadata('Sri Venkateshwara Borewells | Borewell Drilling Bangalore','Professional borewell drilling, robotic drilling, groundwater surveys and casing installation in Bengaluru, Hoskote and Malur. Call +91 9916373437.','/');export default function Page(){return <Home/>}

@@ -1,5 +1,6 @@
 import type {Metadata} from 'next';
-export const siteUrl=(process.env.NEXT_PUBLIC_SITE_URL||'https://slvborewell.vercel.app').replace(/\/$/,'');
+const configuredUrl=process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/,'');
+export const siteUrl=(!configuredUrl||['https://slvborewell.vercel.app','https://slvborewell.com'].includes(configuredUrl))?'https://www.slvborewell.com':configuredUrl;
 export const absoluteUrl=(path='/')=>new URL(path,siteUrl).toString();
 export function pageMetadata(title:string,description:string,path:string):Metadata{return {title,description,alternates:{canonical:absoluteUrl(path)},robots:{index:true,follow:true},openGraph:{type:'website',locale:'en_IN',siteName:'Sri Venkateshwara Borewells',title,description,url:absoluteUrl(path),images:[{url:absoluteUrl('/images/water-strike.jpg'),width:720,height:1280,alt:'Sri Venkateshwara Borewells drilling on site'}]},twitter:{card:'summary_large_image',title,description,images:[absoluteUrl('/images/water-strike.jpg')]}}}
 export function breadcrumbs(items:{name:string;path:string}[]){return {'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:items.map((item,i)=>({'@type':'ListItem',position:i+1,name:item.name,item:absoluteUrl(item.path)}))}}

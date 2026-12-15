@@ -1,0 +1,1 @@
+import Link from 'next/link';export default function NotFound(){return <main className="section wrap"><span className="eyebrow">404 · PAGE NOT FOUND</span><h1>Let’s get you back on solid ground.</h1><p style={{marginTop:25}}>The page you’re looking for could not be found.</p><Link className="button primary" href="/">Back to home</Link></main>}

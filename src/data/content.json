@@ -1,0 +1,394 @@
+{
+  "faqs": [
+    {
+      "q": "What is the cost of borewell drilling for 1000 feet in Bangalore?",
+      "a": "Drilling a 1,000-foot borewell (standard 6.5-inch residential diameter) in Bengaluru costs approximately ₹2.2 lakh to ₹2.6 lakh for drilling, casing, and rig setup, or ₹3.5 lakh to ₹4.2 lakh for a complete turnkey setup including the submersible pump, HDPE delivery pipe, and electricals."
+    },
+    {
+      "q": "What permission is required inside BBMP limits?",
+      "a": "Since March 2024, prior permission is strictly mandatory before drilling any new borewell in Bengaluru. BBMP itself does not issue borewell drilling permits; instead, authority is split between BWSSB and KGWA."
+    },
+    {
+      "q": "What is the Panchayat permission requirement?",
+      "a": "Panchayat NOC & 500m Drinking Water Rule:\n\nUnder the Karnataka Ground Water (Regulation for Protection of Sources of Drinking Water) Act, 1999, drilling within 500 meters of a public drinking water source is prohibited without specific clearance.\n\nGram Panchayats maintain a mandatory borewell register and typically issue a local No Objection Certificate (NOC) after verifying your e-Swathu (Form 9/11) or RTC (Pahani) and checking distance from public borewells."
+    },
+    {
+      "q": "How do you find a good spot to drill?",
+      "a": "Geologists and groundwater surveyors use methods like Vertical Electrical Sounding (VES) or geophysical surveys to identify fractured rock or water-bearing zones. In Bengaluru, a basic geologist site survey typically costs around ₹1,500–₹2,000."
+    },
+    {
+      "q": "When is the best time to drill?",
+      "a": "Summer is often preferred because water levels are at their lowest, helping you gauge reliable long-term yield and avoid drilling into temporary seasonal water."
+    },
+    {
+      "q": "Which drilling method is used?",
+      "a": "Down-the-Hole (DTH) hammer drilling is standard for hard rock formations (common in Bengaluru and much of peninsular India), while rotary drilling is common in softer alluvial or sedimentary strata."
+    },
+    {
+      "q": "How deep do borewells go?",
+      "a": "Depth depends heavily on local geology—often 100–300 ft in alluvial plains, 300–600 ft in semi-urban granite areas, and 500–1,000+ ft in deeper hard rock zones."
+    },
+    {
+      "q": "Do you need permission before drilling?",
+      "a": "Yes, groundwater extraction is regulated in many states and cities (including Bengaluru and other urban bodies, or under Central Ground Water Authority rules depending on the area), and rainwater harvesting is often required for plots or new constructions. Always check local municipal rules and use licensed/registered contractors."
+    },
+    {
+      "q": "What diameter is standard?",
+      "a": "Domestic borewells typically use 4.5-inch or 6-inch diameters, while larger apartments, commercial sites, and agricultural plots may require 6-inch to 8-inch or wider boreholes."
+    },
+    {
+      "q": "What casing pipes are used?",
+      "a": "Heavy-duty PVC casing pipes (such as IS 12818 compliant pipes) are widely used over older steel/GI pipes because they resist corrosion. Casing runs through loose soil and weathered rock down to solid bedrock."
+    },
+    {
+      "q": "Where should the borewell be placed on the plot?",
+      "a": "Keep a safe distance away from septic tanks, soak pits, drains, and potential pollutants, and ensure the drilling rig has enough overhead clearance and access space."
+    },
+    {
+      "q": "What determines the total drilling cost?",
+      "a": "Costs are usually calculated per foot based on depth, borehole diameter, rock hardness/geology, casing pipe length and grade, rig/fuel charges, flushing/development, and pump/motor setup."
+    },
+    {
+      "q": "How long does drilling take?",
+      "a": "A standard residential borewell often takes a day or two, while deeper commercial or industrial wells (500–1,200+ ft) can take several days including casing, flushing/desilting, and yield testing."
+    },
+    {
+      "q": "How do you check water yield and quality?",
+      "a": "Drillers and technicians measure flow/yield during or after flushing (such as using V-notch measurements or test pumping) and test water quality (such as TDS, hardness, iron, fluoride, and nitrates) against drinking/utility standards like IS 10500."
+    },
+    {
+      "q": "How do you keep a borewell productive?",
+      "a": "Proper well development (flushing out fine sand and drilling debris) improves water flow, and clean rainwater harvesting helps recharge groundwater—avoid routing greywater or sewage into a borewell. If a borewell dries up permanently, seal it safely rather than leaving it open."
+    }
+  ],
+  "locations": [
+    {
+      "name": "Bengaluru",
+      "alias": "Bengaluru"
+    },
+    {
+      "name": "Malur",
+      "alias": "Malur"
+    },
+    {
+      "name": "Hoskote",
+      "alias": "Hoskote"
+    },
+    {
+      "name": "Anekal",
+      "alias": "Anekal"
+    },
+    {
+      "name": "Attibele",
+      "alias": "Attibelle"
+    },
+    {
+      "name": "Sarjapura",
+      "alias": "Sarjapura"
+    },
+    {
+      "name": "HSR Layout",
+      "alias": "HSR Layout"
+    },
+    {
+      "name": "Husker",
+      "alias": "Husker"
+    },
+    {
+      "name": "Jigani",
+      "alias": "Jiganni"
+    },
+    {
+      "name": "Kadugodi",
+      "alias": "Kadugodi"
+    },
+    {
+      "name": "Electronic City",
+      "alias": "Electronicity"
+    },
+    {
+      "name": "Hennery",
+      "alias": "Hennery"
+    },
+    {
+      "name": "Devanahalli",
+      "alias": "Devanahalli"
+    },
+    {
+      "name": "Bidarahalli",
+      "alias": "Bidarahalli"
+    },
+    {
+      "name": "Yelahanka",
+      "alias": "Yelanka"
+    },
+    {
+      "name": "Kodathi",
+      "alias": "Kodathi"
+    },
+    {
+      "name": "Dommasandra",
+      "alias": "Dommasandra"
+    },
+    {
+      "name": "Seegehalli",
+      "alias": "Seegehalli"
+    },
+    {
+      "name": "Muthanalur",
+      "alias": "Muthanalur"
+    },
+    {
+      "name": "Bagaluru",
+      "alias": "Bagaluru"
+    },
+    {
+      "name": "Kannamangala",
+      "alias": "Kannamangala"
+    },
+    {
+      "name": "Sathanur",
+      "alias": "Sathanur"
+    },
+    {
+      "name": "Hebbal",
+      "alias": "Hebbal"
+    },
+    {
+      "name": "Medahalli",
+      "alias": "Medahalli"
+    },
+    {
+      "name": "Cheemasandra",
+      "alias": "Cheemasandra"
+    },
+    {
+      "name": "Ayyappa Nagar",
+      "alias": "Ayyappa Nagar"
+    },
+    {
+      "name": "Whitefield",
+      "alias": "Whitefield"
+    },
+    {
+      "name": "Varthur",
+      "alias": "Varthur"
+    },
+    {
+      "name": "Bellandur",
+      "alias": "Bellandur"
+    },
+    {
+      "name": "Narasapura",
+      "alias": "Narasapura"
+    },
+    {
+      "name": "Mugabala",
+      "alias": "Mugabala"
+    },
+    {
+      "name": "Bylanarapura",
+      "alias": "Bylanarapura"
+    },
+    {
+      "name": "Nandhagudi",
+      "alias": "Nandhagudi"
+    },
+    {
+      "name": "Vijapur Devanahalli",
+      "alias": "Vijapur Devanahalli"
+    },
+    {
+      "name": "Sulibele",
+      "alias": "Sulibele"
+    },
+    {
+      "name": "Budigere Cross",
+      "alias": "Budigere Cross"
+    },
+    {
+      "name": "Dodda Gubbi",
+      "alias": "Dodda Gubbi"
+    },
+    {
+      "name": "Chikka Gubbi",
+      "alias": "Chikka Gubbi"
+    },
+    {
+      "name": "Kannuru Bengaluru",
+      "alias": "Kannuru Bengaluru"
+    },
+    {
+      "name": "RK Hegde Nagar",
+      "alias": "RK Hegde Nagar"
+    },
+    {
+      "name": "Nagavara",
+      "alias": "Nagavara"
+    },
+    {
+      "name": "Guntur",
+      "alias": "Guntur"
+    },
+    {
+      "name": "Aavalahalli",
+      "alias": "Aavalahalli"
+    },
+    {
+      "name": "Doddabanahalli",
+      "alias": "Doddabanahalli"
+    },
+    {
+      "name": "Kattamanllur",
+      "alias": "Kattamanllur"
+    },
+    {
+      "name": "Chikkabanahalli",
+      "alias": "Chikkabanahalli"
+    },
+    {
+      "name": "Kodigehalli",
+      "alias": "Kodigehalli"
+    },
+    {
+      "name": "Virgonagar",
+      "alias": "Virgonagar"
+    },
+    {
+      "name": "Sadaramangala",
+      "alias": "Sadaramangala"
+    },
+    {
+      "name": "TC Palya",
+      "alias": "TC Palya"
+    },
+    {
+      "name": "Margondanahalli",
+      "alias": "Margondanahalli"
+    },
+    {
+      "name": "Kalkere",
+      "alias": "Kalkere"
+    },
+    {
+      "name": "Kada Agartala",
+      "alias": "Kada Agartala"
+    },
+    {
+      "name": "Marasandra",
+      "alias": "Marasandra"
+    },
+    {
+      "name": "Chikka Thirupathi",
+      "alias": "Chikka Thirupathi"
+    },
+    {
+      "name": "Vemgal",
+      "alias": "Vemgal"
+    },
+    {
+      "name": "Jadigenhalli",
+      "alias": "Jadigenhalli"
+    },
+    {
+      "name": "Makanahalli",
+      "alias": "Makanahalli"
+    },
+    {
+      "name": "Huskur",
+      "alias": "Huskur"
+    },
+    {
+      "name": "Dunnasandra",
+      "alias": "Dunnasandra"
+    },
+    {
+      "name": "Devangundi",
+      "alias": "Devangundi"
+    },
+    {
+      "name": "Nimekaipura",
+      "alias": "Nimekaipura"
+    },
+    {
+      "name": "Rampura",
+      "alias": "Rampura"
+    },
+    {
+      "name": "Kammasandra",
+      "alias": "Kammasandra"
+    },
+    {
+      "name": "Aduru",
+      "alias": "Aduru"
+    },
+    {
+      "name": "Budigeree Cross",
+      "alias": "Budigeree Cross"
+    },
+    {
+      "name": "Kithaganur",
+      "alias": "Kithaganur"
+    },
+    {
+      "name": "Hormavu",
+      "alias": "Hormavu"
+    },
+    {
+      "name": "Kalyan Nagar",
+      "alias": "Kalyan Nagar"
+    },
+    {
+      "name": "Thanisandra",
+      "alias": "Thanisandra"
+    },
+    {
+      "name": "Geddalahalli",
+      "alias": "Geddalahalli"
+    },
+    {
+      "name": "Singahalli",
+      "alias": "Singahalli"
+    },
+    {
+      "name": "Ittangur",
+      "alias": "Ittangur"
+    },
+    {
+      "name": "Kammanahalli",
+      "alias": "Kammanahalli"
+    },
+    {
+      "name": "Kuguru",
+      "alias": "Kuguru"
+    },
+    {
+      "name": "Anugondanahalli",
+      "alias": "Anugondanahalli"
+    },
+    {
+      "name": "Lakkur",
+      "alias": "Lakkur"
+    },
+    {
+      "name": "Sompura",
+      "alias": "Sompura"
+    },
+    {
+      "name": "Muthasandra",
+      "alias": "Muthasandra"
+    },
+    {
+      "name": "Gunjur",
+      "alias": "Gunjur"
+    },
+    {
+      "name": "Mullur",
+      "alias": "Mullur"
+    },
+    {
+      "name": "Muthanllur Cross",
+      "alias": "Muthanllur Cross"
+    }
+  ]
+}

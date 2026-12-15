@@ -1,0 +1,1 @@
+import content from './content.json';export const locationSlug=(name:string)=>name.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');export const locations=Array.from(new Map(content.locations.map(l=>[locationSlug(l.name),{...l,slug:locationSlug(l.name)}])).values());

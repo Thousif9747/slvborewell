@@ -1,0 +1,10 @@
+node_modules/
+.next/
+.env*.local
+*.tsbuildinfo
+
+lint-results.json
+image-assets.json
+.env
+.env.production
+.env.development
